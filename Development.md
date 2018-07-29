@@ -22,13 +22,13 @@ This class is responsible for the main functionality of the app. It handles the 
 ## EditDialog
 * Edit transaction
 
-##DialogCategory
+## DialogCategory
 * Create new category
 
 # 3. Database Classes
 Finance Manager uses a sqlite database where tables for transactions and categories are stored. To organize these tables, the app uses the class PFASQLiteHelper.
 
-##PFASQLiteHelper
+## PFASQLiteHelper
 This class extends SQLiteOpenHelper and is responsible for fundamental things such as:
 
 * Create table for transactions
@@ -39,7 +39,7 @@ This class extends SQLiteOpenHelper and is responsible for fundamental things su
 * Delete data
 * Delete table
 
-##CategorySQLiteHelper
+## CategorySQLiteHelper
 This class extends SQLiteOpenHelper and is responsible for fundamental things such as:
 
 * Create table for categories
