@@ -10,5 +10,7 @@ This application is a Privacy Friendly App. Privacy Friendly Apps are group of A
 Privacy Friendly App Finance Manager is licensed under the Apache License Version 2.0. The icons used in the nagivation drawer are licensed under the CC BY 2.5. In addition to them the app uses icons from Google Design Material Icons licensed under Apache License Version 2.0. All other images (the logo of Privacy Friendly Apps, the SECUSO logo the app logo and the splash screen icon) copyright Technische Universtität Darmstadt (2016).
 
 ## Contributors
+* Felix Hofmann
+* Leonard Otto
 * David Meiborg
 * Karola Marky (yonjuni)
